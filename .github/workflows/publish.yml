@@ -44,6 +44,9 @@ jobs:
       - name: Build site
         run: python _src/build.py A
 
+      - name: Ensure CNAME file
+        run: echo "yf.nhpwr.com" > _src/dist-yf/CNAME
+
       - name: Write build report
         run: |
           echo "site=yf.nhpwr.com" > _src/build-report.txt
